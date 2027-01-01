@@ -419,6 +419,6 @@ TUNNEL_TOKEN=[JETON_MASQUÉ]
 <div align="center">
 <br>
 
-Projets réalisés avec l'aide de l'IA (Claude Code) · [Voir mes autres dépôts](https://github.com/S1moxi11?tab=repositories)
+[Voir mes autres dépôts](https://github.com/S1moxi11?tab=repositories)
 
 </div>
